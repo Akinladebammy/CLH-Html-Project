@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Where in the world?</title>
+</head>
+<body style="margin: 0; padding: 0; box-sizing: border-box; font-family: 'Nunito Sans', Arial, sans-serif; background-color: #fafafa; color: #111517;">
+    <header style="background-color: white; padding: 24px 0; box-shadow: 0 2px 4px rgba(0,0,0,0.06); margin-bottom: 48px;">
+        <div style="max-width: 1280px; margin: 0 auto; padding: 0 80px; display: flex; justify-content: space-between; align-items: center;">
+            <h1 style="font-size: 24px; font-weight: 800; color: #111517; margin: 0;">Where in the world?</h1>
+            <div style="display: flex; align-items: center; gap: 8px; font-weight: 600; cursor: pointer;">
+                <span>🌙</span>
+                <span>Dark Mode</span>
+            </div>
+        </div>
+    </header>
+    
+    <div style="max-width: 1280px; margin: 0 auto; padding: 0 80px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 48px;">
+            <div style="position: relative; flex: 1; max-width: 480px;">
+                <div style="position: absolute; left: 32px; top: 50%; transform: translateY(-50%); color: #848484;">🔍</div>
+                <input type="text" placeholder="Search for a country..." style="width: 100%; padding: 18px 24px 18px 74px; border: none; border-radius: 5px; background-color: white; box-shadow: 0 2px 9px rgba(0,0,0,0.06); font-size: 14px; color: #111517;">
+            </div>
+            <select style="padding: 18px 24px; border: none; border-radius: 5px; background-color: white; box-shadow: 0 2px 9px rgba(0,0,0,0.06); font-size: 14px; color: #111517; cursor: pointer; min-width: 200px;">
+                <option>Filter by Region</option>
+                <option>Africa</option>
+                <option>Americas</option>
+                <option>Asia</option>
+                <option>Europe</option>
+                <option>Oceania</option>
+            </select>
+        </div>
+        
+        <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 75px;">
+            <div style="background-color: white; border-radius: 5px; overflow: hidden; box-shadow: 0 0 7px 2px rgba(0,0,0,0.03); cursor: pointer; transition: transform 0.2s ease;">
+                <div style="width: 100%; height: 160px; overflow: hidden;">
+                    <div style="width: 100%; height: 100%; background: linear-gradient(to bottom, #000 33.33%, #dd0000 33.33%, #dd0000 66.66%, #ffce00 66.66%);"></div>
+                </div>
+                <div style="padding: 24px;">
+                    <h2 style="font-size: 18px; font-weight: 800; margin: 0 0 16px 0; color: #111517;">Germany</h2>
+                    <div style="font-size: 14px; line-height: 2;">
+                        <div style="margin-bottom: 4px;">
+                            <span style="font-weight: 600;">Population:</span>
+                            <span style="font-weight: 300;">81,770,900</span>
+                        </div>
+                        <div style="margin-bottom: 4px;">
+                            <span style="font-weight: 600;">Region:</span>
+                            <span style="font-weight: 300;">Europe</span>
+                        </div>
+                        <div style="margin-bottom: 4px;">
+                            <span style="font-weight: 600;">Capital:</span>
+                            <span style="font-weight: 300;">Berlin</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="background-color: white; border-radius: 5px; overflow: hidden; box-shadow: 0 0 7px 2px rgba(0,0,0,0.03); cursor: pointer; transition: transform 0.2s ease;">
+                <div style="width: 100%; height: 160px; overflow: hidden;">
+                    <div style="width: 100%; height: 100%; background: repeating-linear-gradient(0deg, #B22234 0, #B22234 7.69%, white 7.69%, white 15.38%); position: relative;">
+                        <div style="position: absolute; top: 0; left: 0; width: 40%; height: 53.85%; background: #3C3B6E;"></div>
+                    </div>
+                </div>
+                <div style="padding: 24px;">
+                    <h2 style="font-size: 18px; font-weight: 800; margin: 0 0 16px 0; color: #111517;">United States of America</h2>
+                    <div style="font-size: 14px; line-height: 2;">
+                        <div style="margin-bottom: 4px;">
+                            <span style="font-weight: 600;">Population:</span>
+                            <span style="font-weight: 300;">323,947,000</span>
+                        </div>
+                        <div style="margin-bottom: 4px;">
+                            <span style="font-weight: 600;">Region:</span>
+                            <span style="font-weight: 300;">Americas</span>
+                        </div>
+                        <div style="margin-bottom: 4px;">
+                            <span style="font-weight: 600;">Capital:</span>
+                            <span style="font-weight: 300;">Washington, D.C.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="background-color: white; border-radius: 5px; overflow: hidden; box-shadow: 0 0 7px 2px rgba(0,0,0,0.03); cursor: pointer; transition: transform 0.2s ease;">
+                <div style="width: 100%; height: 160px; overflow: hidden;">
+                    <div style="width: 100%; height: 100%; background: linear-gradient(to bottom, #009739 25%, #fedd00 25%, #fedd00 75%, #009739 75%); position: relative;">
+                        <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 80px; height: 80px; background: #002776; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fedd00; font-size: 12px; font-weight: bold;">★</div>
+                    </div>
+                </div>
+                <div style="padding: 24px;">
+                    <h2 style="font-size: 18px; font-weight: 800; margin: 0 0 16px 0; color: #111517;">Brazil</h2>
+                    <div style="font-size: 14px; line-height: 2;">
+                        <div style="margin-bottom: 4px;">
+                            <span style="font-weight: 600;">Population:</span>
+                            <span style="font-weight: 300;">206,135,893</span>
+                        </div>
+                        <div style="margin-bottom: 4px;">
+                            <span style="font-weight: 600;">Region:</span>
+                            <span style="font-weight: 300;">Americas</span>
+                        </div>
+                        <div style="margin-bottom: 4px;">
+                            <span style="font-weight: 600;">Capital:</span>
+                            <span style="font-weight: 300;">Brasília</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="background-color: white; border-radius: 5px; overflow: hidden; box-shadow: 0 0 7px 2px rgba(0,0,0,0.03); cursor: pointer; transition: transform 0.2s ease;">
+                <div style="width: 100%; height: 160px; overflow: hidden;">
+                    <div style="width: 100%; height: 100%; background: linear-gradient(to bottom, #003897 50%, #ffffff 50%); position: relative;">
+                        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 30%; background: #dc1e35;"></div>
+                        <div style="position: absolute; bottom: 0; left: 0; width: 100%; height: 30%; background: #dc1e35;"></div>
+                    </div>
+                </div>
+                <div style="padding: 24px;">
+                    <h2 style="font-size: 18px; font-weight: 800; margin: 0 0 16px 0; color: #111517;">Iceland</h2>
+                    <div style="font-size: 14px; line-height: 2;">
+                        <div style="margin-bottom: 4px;">
+                            <span style="font-weight: 600;">Population:</span>
+                            <span style="font-weight: 300;">334,300</span>
+                        </div>
+                        <div style="margin-bottom: 4px;">
+                            <span style="font-weight: 600;">Region:</span>
+                            <span style="font-weight: 300;">Europe</span>
+                        </div>
+                        <div style="margin-bottom: 4px;">
+                            <span style="font-weight: 600;">Capital:</span>
+                            <span style="font-weight: 300;">Reykjavík</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="background-color: white; border-radius: 5px; overflow: hidden; box-shadow: 0 0 7px 2px rgba(0,0,0,0.03); cursor: pointer; transition: transform 0.2s ease;">
+                <div style="width: 100%; height: 160px; overflow: hidden;">
+                    <div style="width: 100%; height: 100%; background: linear-gradient(135deg, #000 25%, transparent 25%), linear-gradient(-135deg, #000 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #000 75%), linear-gradient(-45deg, transparent 75%, #000 75%); background-size: 30px 30px; background-position: 0 0, 0 15px, 15px -15px, -15px 0px; background-color: #dc143c; position: relative;">
+                        <div style="position: absolute; top: 50%; left: 15%; transform: translateY(-50%); color: white; font-size: 24px;">☪</div>
+                    </div>
+                </div>
+                <div style="padding: 24px;">
+                    <h2 style="font-size: 18px; font-weight: 800; margin: 0 0 16px 0; color: #111517;">Afghanistan</h2>
+                    <div style="font-size: 14px; line-height: 2;">
+                        <div style="margin-bottom: 4px;">
+                            <span style="font-weight: 600;">Population:</span>
+                            <span style="font-weight: 300;">27,657,145</span>
+                        </div>
+                        <div style="margin-bottom: 4px;">
+                            <span style="font-weight: 600;">Region:</span>
+                            <span style="font-weight: 300;">Asia</span>
+                        </div>
+                        <div style="margin-bottom: 4px;">
+                            <span style="font-weight: 600;">Capital:</span>
+                            <span style="font-weight: 300;">Kabul</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="background-color: white; border-radius: 5px; overflow: hidden; box-shadow: 0 0 7px 2px rgba(0,0,0,0.03); cursor: pointer; transition: transform 0.2s ease;">
+                <div style="width: 100%; height: 160px; overflow: hidden;">
+                    <div style="width: 100%; height: 100%; background: linear-gradient(to bottom, #003897 33.33%, #ffce00 33.33%, #ffce00 66.66%, #003897 66.66%);"></div>
+                </div>
+                <div style="padding: 24px;">
+                    <h2 style="font-size: 18px; font-weight: 800; margin: 0 0 16px 0; color: #111517;">Åland Islands</h2>
+                    <div style="font-size: 14px; line-height: 2;">
+                        <div style="margin-bottom: 4px;">
+                            <span style="font-weight: 600;">Population:</span>
+                            <span style="font-weight: 300;">28,875</span>
+                        </div>
+                        <div style="margin-bottom: 4px;">
+                            <span style="font-weight: 600;">Region:</span>
+                            <span style="font-weight: 300;">Europe</span>
+                        </div>
+                        <div style="margin-bottom: 4px;">
+                            <span style="font-weight: 600;">Capital:</span>
+                            <span style="font-weight: 300;">Mariehamn</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="background-color: white; border-radius: 5px; overflow: hidden; box-shadow: 0 0 7px 2px rgba(0,0,0,0.03); cursor: pointer; transition: transform 0.2s ease;">
+                <div style="width: 100%; height: 160px; overflow: hidden;">
+                    <div style="width: 100%; height: 100%; background: #dc143c; position: relative;">
+                        <div style="position: absolute; top: 50%; left: 30%; transform: translateY(-50%); color: #000; font-size: 48px;">🦅</div>
+                    </div>
+                </div>
+                <div style="padding: 24px;">
+                    <h2 style="font-size: 18px; font-weight: 800; margin: 0 0 16px 0; color: #111517;">Albania</h2>
+                    <div style="font-size: 14px; line-height: 2;">
+                        <div style="margin-bottom: 4px;">
+                            <span style="font-weight: 600;">Population:</span>
+                            <span style="font-weight: 300;">2,886,026</span>
+                        </div>
+                        <div style="margin-bottom: 4px;">
+                            <span style="font-weight: 600;">Region:</span>
+                            <span style="font-weight: 300;">Europe</span>
+                        </div>
+                        <div style="margin-bottom: 4px;">
+                            <span style="font-weight: 600;">Capital:</span>
+                            <span style="font-weight: 300;">Tirana</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="background-color: white; border-radius: 5px; overflow: hidden; box-shadow: 0 0 7px 2px rgba(0,0,0,0.03); cursor: pointer; transition: transform 0.2s ease;">
+                <div style="width: 100%; height: 160px; overflow: hidden;">
+                    <div style="width: 100%; height: 100%; background: linear-gradient(to right, #009639 50%, #ffffff 50%); position: relative;">
+                        <div style="position: absolute; top: 30%; left: 25%; color: #dc143c; font-size: 32px;">☪</div>
+                        <div style="position: absolute; top: 45%; left: 25%; color: #dc143c; font-size: 16px;">★</div>
+                    </div>
+                </div>
+                <div style="padding: 24px;">
+                    <h2 style="font-size: 18px; font-weight: 800; margin: 0 0 16px 0; color: #111517;">Algeria</h2>
+                    <div style="font-size: 14px; line-height: 2;">
+                        <div style="margin-bottom: 4px;">
+                            <span style="font-weight: 600;">Population:</span>
+                            <span style="font-weight: 300;">40,400,000</span>
+                        </div>
+                        <div style="margin-bottom: 4px;">
+                            <span style="font-weight: 600;">Region:</span>
+                            <span style="font-weight: 300;">Africa</span>
+                        </div>
+                        <div style="margin-bottom: 4px;">
+                            <span style="font-weight: 600;">Capital:</span>
+                            <span style="font-weight: 300;">Algiers</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
